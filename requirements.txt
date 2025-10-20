@@ -1,0 +1,7 @@
+pip install virtualenv
+
+virtualenv my_env
+
+venv\Scripts\activate
+
+pip install langchain==0.1.0 openai==0.28 gradio==4.21.0 chromadb tiktoken
